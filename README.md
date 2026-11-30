@@ -30,19 +30,19 @@ Front end web development for group 31
     <h2>Articles</h2>
     <article>
       <h3>What is machine learning?</h3>
-      <p><small>By Amina Wanjiru · 12 Nov 2026</small></p>
+      <p><small>By Hillary Gathaiya · 12 Nov 2026</small></p>
       <p>Machine learning finds patterns in examples instead of using hand-written rules.</p>
       <a href="#">Read more</a>
     </article>
     <article>
       <h3>How chatbots predict the next word</h3>
-      <p><small>By Brian Otieno · 5 Nov 2026</small></p>
+      <p><small>By Alphonsos Weru · 5 Nov 2026</small></p>
       <p>Language models read text and guess what comes next.</p>
       <a href="#">Read more</a>
     </article>
     <article>
       <h3>Bias in AI</h3>
-      <p><small>By Chloe Kamau · 28 Oct 2026</small></p>
+      <p><small>By Thiga Ronnken· 28 Oct 2026</small></p>
       <p>If training data leaves people out, the results will too.</p>
       <a href="#">Read more</a>
     </article>
