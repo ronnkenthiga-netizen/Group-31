@@ -1,5 +1,3 @@
-# Group-31
-Front end web development for group 31
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -30,19 +28,19 @@ Front end web development for group 31
     <h2>Articles</h2>
     <article>
       <h3>What is machine learning?</h3>
-      <p><small>By Amina Wanjiru · 12 Nov 2026</small></p>
+      <p><small>By Hillary Gathaiya· 12 Nov 2026</small></p>
       <p>Machine learning finds patterns in examples instead of using hand-written rules.</p>
       <a href="#">Read more</a>
     </article>
     <article>
       <h3>How chatbots predict the next word</h3>
-      <p><small>By Brian Otieno · 5 Nov 2026</small></p>
+      <p><small>By Alphonsos Weru · 5 Nov 2026</small></p>
       <p>Language models read text and guess what comes next.</p>
       <a href="#">Read more</a>
     </article>
     <article>
       <h3>Bias in AI</h3>
-      <p><small>By Chloe Kamau · 28 Oct 2026</small></p>
+      <p><small>By Thiga Ronnken· 28 Oct 2026</small></p>
       <p>If training data leaves people out, the results will too.</p>
       <a href="#">Read more</a>
     </article>
@@ -52,18 +50,18 @@ Front end web development for group 31
     <h2>Authors</h2>
     <table border="1" cellpadding="6">
       <tr><th>Author</th><th>Course</th><th>Focus</th><th>Articles</th></tr>
-      <tr><td>Amina Wanjiru</td><td>Computer Science</td><td>Machine learning</td><td>2</td></tr>
-      <tr><td>Brian Otieno</td><td>Software Engineering</td><td>Language models</td><td>1</td></tr>
-      <tr><td>Chloe Kamau</td><td>Data Science</td><td>AI ethics</td><td>1</td></tr>
+      <tr><td>Hillary Gathaiya</td><td>Computer Science</td><td>Machine learning</td><td>2</td></tr>
+      <tr><td>Alphonsos weru</td><td>Software Engineering</td><td>Language models</td><td>1</td></tr>
+      <tr><td>Thiga Ronnken</td><td>Data Science</td><td>AI ethics</td><td>1</td></tr>
     </table>
   </section>
 
   <section id="members">
     <h2>Members</h2>
     <ul>
-      <li>Grace Achieng – President</li>
-      <li>Samuel Kiptoo – Vice President</li>
-      <li>Amina Wanjiru – Head of Content</li>
+      <li>Thiga Ronnken – President</li>
+      <li>Hillary Gathaiya – Vice President</li>
+      <li>Alphonsos Weru – Head of Content</li>
     </ul>
   </section>
 
